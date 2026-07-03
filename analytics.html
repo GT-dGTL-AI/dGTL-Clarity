@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analytics — dGTL Clarity</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-root"></div>
+
+    <main class="main">
+      <div class="page-header">
+        <div>
+          <h1>Analytics</h1>
+          <div class="page-sub">Intake volume, findings and decision outcomes across the current data set</div>
+        </div>
+      </div>
+
+      <div class="kpi-grid" id="kpi-grid"></div>
+
+      <div class="card insight-panel" id="insight-panel">
+        <div class="insight-icon">&#9432;</div>
+        <div>
+          <div class="insight-tag">Insight</div>
+          <div class="insight-text" id="insight-text">Click any bar below to see a plain-language insight drawn from the current data.</div>
+        </div>
+      </div>
+
+      <div class="analytics-grid">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2>Requests by Type</h2>
+              <div class="card-sub">Click a bar for insight</div>
+            </div>
+          </div>
+          <div class="card-body" id="type-breakdown"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2>Findings by Category</h2>
+              <div class="card-sub">Validation vs. Forensic — click a bar for insight</div>
+            </div>
+          </div>
+          <div class="card-body" id="findings-breakdown"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>Decision Outcomes</h2>
+            <div class="card-sub">Breakdown of resolved requests by final decision — click a bar for insight</div>
+          </div>
+        </div>
+        <div class="card-body" id="decision-breakdown"></div>
+      </div>
+
+      <div class="card mt-24">
+        <div class="card-header">
+          <div>
+            <h2>Success Metrics (Target State)</h2>
+            <div class="card-sub">Production-phase goals as defined in the BRD — not measured from demo data</div>
+          </div>
+        </div>
+        <div class="card-body" style="padding: 0;">
+          <table class="metric-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>Target</th>
+              </tr>
+            </thead>
+            <tbody id="success-metrics-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/analytics.js"></script>
+</body>
+</html>

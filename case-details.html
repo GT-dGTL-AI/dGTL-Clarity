@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Details — dGTL Clarity</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-root"></div>
+
+    <main class="main">
+      <button class="back-link" id="back-link">&larr; Back</button>
+
+      <div id="not-found" class="card" style="display:none;">
+        <div class="card-body table-empty">Request not found.</div>
+      </div>
+
+      <div id="case-content">
+        <div class="card case-summary" id="case-summary"></div>
+
+        <div class="case-layout">
+          <div class="case-main">
+            <div class="card">
+              <div class="card-header">
+                <div>
+                  <h2>Document Classification &amp; Extraction</h2>
+                  <div class="card-sub">Each document shown with its classified type, confidence score and extracted key fields</div>
+                </div>
+              </div>
+              <div class="card-body" id="documents-body"></div>
+            </div>
+
+            <div class="card mt-24">
+              <div class="card-header">
+                <div>
+                  <h2>Checklist</h2>
+                  <div class="card-sub">Required documents for this request type</div>
+                </div>
+                <div class="checklist-progress">
+                  <div class="checklist-progress-label mono" id="checklist-progress-label"></div>
+                  <div class="checklist-progress-track">
+                    <div class="checklist-progress-fill" id="checklist-progress-fill"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="card-body" id="checklist-body"></div>
+            </div>
+
+            <div class="card mt-24">
+              <div class="card-header">
+                <div>
+                  <h2>Consistency &amp; Anomaly Findings</h2>
+                  <div class="card-sub">Plain-language findings, tagged by category</div>
+                </div>
+              </div>
+              <div class="card-body" id="findings-body"></div>
+            </div>
+
+            <div class="card mt-24" id="correspondence-card">
+              <div class="card-header">
+                <div>
+                  <h2>Draft Member Correspondence</h2>
+                  <div class="card-sub">Auto-drafted from the outstanding checklist items — review and edit before sending</div>
+                </div>
+              </div>
+              <div class="card-body">
+                <textarea class="email-draft" id="email-draft"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <div class="case-side">
+            <div class="card">
+              <div class="card-header">
+                <h2>Decision</h2>
+              </div>
+              <div class="card-body" id="decision-panel-body"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-header">
+                <h2>Case Activity Log</h2>
+              </div>
+              <div class="card-body" id="activity-body"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-overlay hidden" id="analysis-modal-overlay">
+    <div class="modal-box">
+      <div class="modal-title">Analyzing <span class="mono" id="modal-req-id"></span></div>
+      <div class="modal-sub" id="modal-progress-sub"></div>
+      <ul class="step-list" id="step-list"></ul>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/case-details.js"></script>
+</body>
+</html>

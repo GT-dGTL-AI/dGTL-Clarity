@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Needs Attention — dGTL Clarity</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-root"></div>
+
+    <main class="main">
+      <div class="page-header">
+        <div>
+          <h1>Needs Attention</h1>
+          <div class="page-sub">Every analysed request consolidated into a single workspace, plus resolved cases for reference</div>
+        </div>
+      </div>
+
+      <div class="section-label">Awaiting Decision (<span id="awaiting-count">0</span>)</div>
+      <div class="card">
+        <div class="card-body" style="padding: 0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Request ID</th>
+                <th>Type</th>
+                <th>Member Ref</th>
+                <th>Documents</th>
+                <th>Received</th>
+                <th>Status</th>
+                <th>Suggested Action</th>
+              </tr>
+            </thead>
+            <tbody id="awaiting-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="section-label">Resolved (<span id="resolved-count">0</span>)</div>
+      <div class="card">
+        <div class="card-body" style="padding: 0;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Request ID</th>
+                <th>Type</th>
+                <th>Member Ref</th>
+                <th>Documents</th>
+                <th>Received</th>
+                <th>Status</th>
+                <th>Outcome</th>
+              </tr>
+            </thead>
+            <tbody id="resolved-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/needs-attention.js"></script>
+</body>
+</html>
